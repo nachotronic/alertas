@@ -12,12 +12,12 @@
       "darrera_pub": "2026-08-26T07:29:08Z",
       "darrer_periode": "202606",
       "incorporat": false,
-      "intents": 3,
-      "proper_intent": "2026-08-26T09:49:19Z",
+      "intents": 4,
+      "proper_intent": "2026-08-26T10:23:20Z",
       "artefacte_url": "https://nachotronic.github.io/alertas/hipoteques.xlsx",
       "font_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=13896",
       "proper_periode_ref": "Junio 2026",
-      "darrera_comprovacio": "2026-08-26T09:44:19Z"
+      "darrera_comprovacio": "2026-08-26T10:18:20Z"
     }
   ]
 }
